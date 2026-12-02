@@ -43,7 +43,7 @@ call-center-operator-performance/
 │   ├── telecom_clients.csv
 │   └── telecom_dataset_new.csv
 ├── notebooks/
-│   └── 01_task_decomposition.ipynb
+│   └── operator_performance_analysis.ipynb
 ├── .gitignore
 ├── README.md
 └── requirements.txt
